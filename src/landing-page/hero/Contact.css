@@ -1,0 +1,138 @@
+
+.contact-section {
+  width: 100%;
+  padding: 100px 20px;
+  background: linear-gradient(
+    110deg,
+    #eaf4ff 0%,
+    #ffffff 50%,
+    #fff0f0 100%
+  );
+}
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-heading h2 {
+  color: #071b2b;
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.contact-heading p {
+  font-size: 23px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.contact-form {
+  max-width: 905px;
+  margin: auto;
+  padding: 35px 55px 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label,
+.right-field label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.form-group input,
+.right-field textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-group input {
+  height: 44px;
+}
+
+.right-field textarea {
+  height: 236px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.right-field textarea:focus {
+  border-color: #087cff;
+}
+
+.form-group input::placeholder,
+.right-field textarea::placeholder {
+  color: #aaa;
+}
+
+.contact-btn {
+  display: block;
+  width: 50%;
+  margin: 30px auto 0;
+  padding: 13px;
+  border: none;
+  border-radius: 30px;
+  background: #087cff;
+  color: white;
+  font-size: 23px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background: #0066d6;
+}
+
+@media (max-width: 767px) {
+  .contact-section {
+    padding: 60px 15px;
+  }
+
+  .contact-heading h2 {
+    font-size: 25px;
+  }
+
+  .contact-heading p {
+    font-size: 16px;
+  }
+
+  .contact-form {
+    padding: 25px 20px;
+  }
+
+  .form-fields {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .right-field textarea {
+    height: 150px;
+  }
+
+  .contact-btn {
+    width: 100%;
+    font-size: 18px;
+  }
+}

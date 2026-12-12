@@ -1,0 +1,121 @@
+
+.experts-section {
+  width: 100%;
+  max-width: 100%;
+  padding: 40px 0 0;
+  margin: 0;
+}
+
+.experts-section .row {
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.experts-section h2 {
+  color: #071b2b;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.expert-card {
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.expert-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+.expert-card h4 {
+  color: #071b2b;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.expert-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.peace-pharma-section {
+  width: 100%;
+  background: linear-gradient(
+    110deg,
+    #eaf4ff 0%,
+    #ffffff 50%,
+    #fff0f0 100%
+  );
+  padding: 45px 20px 60px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.peace-section {
+  padding: 20px;
+  text-align: center;
+  background: transparent;
+}
+
+.pharma-heading {
+  margin-top: 65px;
+  text-align: center;
+}
+
+.pharma-heading h2 {
+  color: #071b2b;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.pharma-heading p {
+  color: #444;
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+@media (max-width: 767px) {
+  .experts-section {
+    padding-top: 30px;
+  }
+
+  .peace-pharma-section {
+    padding: 30px 15px;
+  }
+
+  .peace-section p br {
+    display: none;
+  }
+
+  .pharma-heading {
+    margin-top: 45px;
+  }
+
+  .pharma-heading h2 {
+    font-size: 23px;
+  }
+}
+
+.peace-section button {
+  background-color: #087cff;
+  color: white;
+  border: none;
+  padding: 13px 45px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(8, 124, 255, 0.2);
+}
+
+.peace-section button:hover {
+  background-color: #0066d6;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(8, 124, 255, 0.3);
+}

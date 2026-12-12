@@ -1,0 +1,13 @@
+.footer-section {
+  width: 90%;
+  
+  padding: 0;
+  position: static;
+  margin-left:160px;
+}
+
+.footer-section img {
+  display: block;
+  width: 90%;
+  height:620px;
+}

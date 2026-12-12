@@ -1,0 +1,92 @@
+
+.landscape-section {
+  padding-top: 30px;
+  padding-bottom: 50px;
+}
+
+.landscape-section h2 {
+  color: #071b2b;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.landscape-section h3 {
+  color: #071b2b;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.landscape-section p {
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Left side */
+.landscape-cards {
+  padding: 15px;
+}
+
+/* Individual cards */
+.landscape-card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #eeeeee;
+}
+
+/* Right side image */
+.landscape-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+}
+
+/* Main image */
+.landscape-image img {
+  width: 80%;
+  height: auto;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .landscape-section h2 {
+    font-size: 22px;
+  }
+
+  .landscape-card {
+    padding: 15px;
+  }
+
+  .landscape-image {
+    margin-top: 20px;
+  }
+
+  .landscape-image img {
+    width: 100%;
+  }
+}
+
+ .landscape-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.landscape-card i {
+  color: #087bff;
+  font-size: 22px;
+  margin-top: 2px;
+}
+
+.landscape-card h3 {
+  display: inline;
+  margin: 0;
+}
+
+.landscape-card p {
+  margin-top: 8px;
+}

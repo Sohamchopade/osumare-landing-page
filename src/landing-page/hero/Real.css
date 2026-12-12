@@ -1,0 +1,145 @@
+
+.real-section {
+  width: 100%;
+  padding: 70px 0;
+  background-color: #ffffff;
+}
+
+.real-section .section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #071b35;
+  margin-bottom: 55px;
+}
+
+.real-section .row {
+  display: flex;
+  align-items: center;
+}
+
+.real-section .col-md-6 {
+  width: 50%;
+  padding: 15px;
+}
+
+.real-section .col-md-6 img {
+  width: 100%;
+  max-width:400px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin-left:200px;
+}
+
+.real-section h3 {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #071b35;
+  margin-bottom: 20px;
+}
+
+.real-section p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+.real-estate-btn {
+  background-color: #087cff;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 55px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.real-estate-btn:hover {
+  background-color: #0066d6;
+}
+
+  
+@media (max-width: 576px) {
+  .real-section {
+    padding: 40px 0;
+  }
+
+  .real-section .section-title {
+    font-size: 24px;
+    margin-bottom: 25px;
+    padding: 0 15px;
+  }
+
+  .real-section .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .real-section .col-md-6 {
+    width: 100%;
+  }
+
+   .real-section .col-md-6 img {
+    width: 507px;
+    height: 432px;
+    margin: auto;
+    display: block;
+    object-fit: contain;
+}
+
+  .real-section .section-title {
+    font-size: 27px;
+    margin-bottom: 35px;
+  }
+
+  .real-section h3 {
+    font-size: 22px;
+  }
+
+  .real-section p {
+    font-size: 15px;
+  }
+}
+
+ 
+@media (max-width: 576px) {
+  .real-section {
+    padding: 40px 0;
+  }
+
+  .real-section .section-title {
+    font-size: 24px;
+    margin-bottom: 25px;
+    padding: 0 15px;
+  }
+
+  .real-section .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .real-section .col-md-6 {
+    width: 100%;
+  }
+
+     .col-md-6 img {
+    width:500px;
+    height: 400px;
+    
+    object-fit: contain;
+}
+
+  .real-section h3 {
+    font-size: 21px;
+  }
+
+  .real-section p {
+    font-size: 14px;
+    padding: 0 5px;
+  }
+}
